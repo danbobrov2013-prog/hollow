@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#090a0d" />
+    <meta name="description" content="Hollow — ночь в доме, который учится у тебя." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>Hollow — ночь учится</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game-canvas" aria-label="Игровая сцена"></canvas>
+      <div id="grain" aria-hidden="true"></div>
+      <section id="screen" class="screen"></section>
+      <div id="hud" class="hud hidden">
+        <div class="topline"><span id="night-label">НОЧЬ 1</span><span id="clock">06:00</span></div>
+        <div id="hint" class="hint">Дом слушает.</div>
+        <div id="joystick" class="joystick" aria-label="Движение"><span></span></div>
+        <div id="look-pad" class="look-pad" aria-label="Поворот камеры"></div>
+        <button id="run" class="run-button" aria-label="Бежать">БЕГ</button>
+        <div class="actions">
+          <button id="hide-wardrobe" class="control-button">Шкаф</button>
+          <button id="hide-bed" class="control-button">Под кровать</button>
+          <button id="torch" class="control-button torch">Фонарик</button>
+        </div>
+        <div class="hud-footer"><button id="mic" class="text-button">Записать шёпот</button><span id="hide-status"></span></div>
+      </div>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
