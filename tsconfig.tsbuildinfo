@@ -1,1 +1,0 @@
-{"root":["./src/game.ts","./src/main.ts","./src/audio/audio.ts","./src/monster-ai/monster.ts","./src/player/player.ts","./src/profile/profile.ts","./src/scene/scene.ts","./src/ui/ui.ts"],"version":"5.9.3"}
